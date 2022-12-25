@@ -11,7 +11,7 @@
 * **Something:**
   * [Date, time](Date,-time)
   * [Two pointers](Two-pointers)
-  * Testing
+  * [Testing](Testing.md)
   * Binary search
   * Fractional cascading
   * Ternary search
