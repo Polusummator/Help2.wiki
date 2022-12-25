@@ -1,4 +1,4 @@
-* **Math:**
+* **Mathematics:**
   * [Quick pow](Quick-pow)
   * [Bitwise operations](Bitwise-operations)
   * Euler function
