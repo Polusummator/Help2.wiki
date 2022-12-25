@@ -1,71 +1,71 @@
-* **Математика:**
-  * [Быстрое возведение в степень](Quick-pow)
-  * Битовые операции
-  * Функция Эйлера
-  * Расширенный алгоритм Евклида
-  * Решето Эратосфена
-  * Проверка на простоту
-  * Факторизация
-  * НОД и НОК
-  * Число сочетаний
-* **Что-то:**
-  * Дата, время
+* **Math:**
+  * [Quick pow](Quick-pow)
+  * Bitwise operations
+  * Euler function
+  * GCD Extended
+  * Sieve of Eratosthenes
+  * Check for simplicity
+  * Factorization
+  * GCD and LCM
+  * Number of combinations (nCr)
+* **Something:**
+  * Date, time
   * combinations_enumeration (пока хз, что это и зачем)
-  * Два указателя
-  * Тестирование
-  * Бинпоиск
-  * Частичное каскадирование
-  * Тернарный поиск
-  * Сортировки
-* **Строки:**
-  * Хеши
-  * Z-функция
-  * Префикс-функция
-  * Алгоритм Манакера
-  * Бор
-  * Суффиксный автомат (наверно, надо удалить)
-  * Хаффман
-* **ДП:**
-  * НОП
-  * НВП
-  * НОВП
-  * Задача о рюкзаке
-  * Расстояние Левенштейна
+  * Two pointers
+  * Testing
+  * Binary search
+  * Fractional cascading
+  * Ternary search
+  * Sorts
+* **Strings:**
+  * Hashes
+  * Z-function
+  * Prefix-функция
+  * Manacher
+  * Trie
+  * Suffix automaton (наверно, надо удалить)
+  * Huffman
+* **Dynamic programming**
+  * LCS
+  * LIS
+  * LCIS
+  * Knapsack
+  * Levenshtein
   * Convex Hull Trick
-  * Матричная оптимизация
+  * Matrix optimization
   * Meet-in-the-middle
-* **Структуры данных:**
-  * Куча
-  * Дерево отрезков
-  * Персистентное дерево отрезков
-  * Sparse table (разреженная таблица)
-  * Sqrt-декомпозиция
-  * Алгоритм Mo
-  * СНМ
-  * Дерево mergesort
-  * 2D-задачи на дерево отрезков
-  * Префиксные суммы
-  * Дерево Фенвика
-  * Декартово дерево
-  * Декартово дерево по неявному ключу
-* **Графы:**
-  * DFS (обход в глубину)
-  * BFS (обход в ширину)
-  * Форд-Беллман
-  * Флойд
-  * Дейкстра
-  * Остовные деревья
-  * Топологическая сортировка
-  * Конденсация
+* **Data structures:**
+  * Heap
+  * Segment tree
+  * Persistent segment tree
+  * Sparse table
+  * Sqrt-decomposition
+  * Mo
+  * Disjoint set union
+  * Mergesort tree
+  * 2D-problems with segment tree
+  * Prefix sum
+  * Fenwick tree
+  * Treap
+  * Implicit treap
+* **Graphs:**
+  * DFS
+  * BFS
+  * Ford-Bellman
+  * Floyd
+  * Dijkstra
+  * Minimal spanning tree
+  * Topological sort
+  * Condensation
   * 2-SAT
-  * Эйлеровость
-  * Мосты и точки сочленения
-  * LCA (наименьший общий предок)
-  * Паросочетания
-  * Алгоритм Куна
-  * Гамильтонов цикл
-* **Геометрия:**
-  * Основные понятия
-  * Пересечения
-  * Многоугольники
-  * Выпуклая оболочка
+  * Eulerian cycle
+  * Bridges and cutpoints
+  * LCA
+  * Maximal matching
+  * Kuhn
+  * Hamiltonian cycle
+* **Geometry:**
+  * Basic concepts of geometry
+  * Intersections
+  * Polygons
+  * Convex hull
