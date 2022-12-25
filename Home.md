@@ -7,7 +7,7 @@
   * [Check for simplicity](Check-for-simplicity)
   * [Factorization](Factorization)
   * [GCD and LCM](GCD-and-LCM)
-  * Number of combinations (nCr)
+  * [Number of combinations (nCr)](Number-of-combinations-(nCr))
 * **Something:**
   * Date, time
   * combinations_enumeration (пока хз, что это и зачем)

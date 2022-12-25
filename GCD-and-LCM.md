@@ -14,4 +14,4 @@ cout << b << endl;
 
 НОК (LCM) - наименьшее общее кратное
 
-$LCM(a, b) = \frac{(a \cdot b)}{GCD(a, b)}$
+$LCM(a, b) = \frac{a \cdot b}{GCD(a, b)}$
