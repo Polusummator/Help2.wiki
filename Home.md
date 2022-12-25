@@ -9,9 +9,8 @@
   * [GCD and LCM](GCD-and-LCM)
   * [Number of combinations (nCr)](Number-of-combinations-(nCr))
 * **Something:**
-  * Date, time
-  * combinations_enumeration (пока хз, что это и зачем)
-  * Two pointers
+  * [Date, time](Date,-time)
+  * [Two pointers](Two-pointers)
   * Testing
   * Binary search
   * Fractional cascading
@@ -20,7 +19,7 @@
 * **Strings:**
   * Hashes
   * Z-function
-  * Prefix-функция
+  * Prefix-function
   * Manacher
   * Trie
   * Suffix automaton (наверно, надо удалить)
