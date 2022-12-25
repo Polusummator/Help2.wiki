@@ -10,4 +10,4 @@ def quick_pow(x, y):
     return quick_pow(x, y - 1) * x
 ```
 
-Асимптотика - $O(log n)$
+Асимптотика - $O(\log{n})$
