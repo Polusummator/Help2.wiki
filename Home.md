@@ -15,7 +15,7 @@
   * [Binary search](Binary-search)
   * [Fractional cascading](Fractional-cascading)
   * [Ternary search](Ternary-search)
-  * Sorts
+  * [Sorts](Sorts)
 * **Strings:**
   * Hashes
   * Z-function
