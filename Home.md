@@ -14,7 +14,7 @@
   * [Testing](Testing)
   * [Binary search](Binary-search)
   * [Fractional cascading](Fractional-cascading)
-  * Ternary search
+  * [Ternary search](Ternary-search)
   * Sorts
 * **Strings:**
   * Hashes
@@ -24,7 +24,7 @@
   * Trie
   * Suffix automaton (наверно, надо удалить)
   * Huffman
-* **Dynamic programming**
+* **Dynamic programming:**
   * LCS
   * LIS
   * LCIS
