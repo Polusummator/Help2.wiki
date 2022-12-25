@@ -1,6 +1,6 @@
 * **Math:**
   * [Quick pow](Quick-pow)
-  * Bitwise operations
+  * [Bitwise operations](Bitwise-operations)
   * Euler function
   * GCD Extended
   * Sieve of Eratosthenes
