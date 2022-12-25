@@ -1,10 +1,10 @@
 * **Mathematics:**
   * [Quick pow](Quick-pow)
   * [Bitwise operations](Bitwise-operations)
-  * Euler function
-  * GCD Extended
-  * Sieve of Eratosthenes
-  * Check for simplicity
+  * [Euler function](Euler-function)
+  * [GCD Extended](GCD-Extended)
+  * [Sieve of Eratosthenes](Sieve-of-Eratosthenes)
+  * [Check for simplicity](Check-for-simplicity)
   * Factorization
   * GCD and LCM
   * Number of combinations (nCr)
