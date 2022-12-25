@@ -1,6 +1,6 @@
 ### Быстрое возведение в степень
 
-```
+```py
 def quick_pow(x, y):
     if not y:
         return 1
