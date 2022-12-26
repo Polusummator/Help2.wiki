@@ -37,7 +37,7 @@
   * [Segment tree](Segment-tree)
   * [Persistent segment tree](Persistent-segment-tree)
   * [Sparse table](Sparse-table)
-  * Sqrt-decomposition
+  * [Sqrt-decomposition](Sqrt-decomposition)
   * Mo
   * Disjoint set union
   * Mergesort tree
