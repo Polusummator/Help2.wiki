@@ -1,8 +1,6 @@
-# Huffman
+# Кодирование Хаффмана
 
-Кодирование Хаффмана
-
-Код Хаффмана - алгоритм оптимального префиксного кодирования
+**Код Хаффмана** - алгоритм оптимального префиксного кодирования
 
 ```cpp
 struct Node {
@@ -24,8 +22,8 @@ void dfs(Node* v, unordered_map<char, string>& codes, string cur_code = "") {
 signed main() {
     int n;
     cin >> n;
-    vector<int> freq(n);
-    vector<char> let(n);
+    vector<int> freq(n); // частоты символов
+    vector<char> let(n); // символы
     cin >> freq;
     cin >> let;
     set<pair<int, Node*>> s;

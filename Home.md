@@ -22,7 +22,7 @@
   * [Prefix-function](Prefix-function)
   * [Manacher](Manacher)
   * [Trie](Trie)
-  * Huffman
+  * [Huffman](Huffman)
 * **Dynamic programming:**
   * LCS
   * LIS
