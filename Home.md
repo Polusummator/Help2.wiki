@@ -17,7 +17,7 @@
   * [Ternary search](Ternary-search)
   * [Sorts](Sorts)
 * **Strings:**
-  * Hashes
+  * [Hashes](Hashes)
   * Z-function
   * Prefix-function
   * Manacher
