@@ -63,7 +63,6 @@
   * Kuhn
   * Hamiltonian cycle
 * **Geometry:**
-  * Basic concepts of geometry
-  * Intersections
-  * Polygons
-  * Convex hull
+  * [Basic concepts of geometry](Basic-concepts-of-geometry)
+  * [Intersections](Intersections)
+  * [Convex hull](Convex-hull-trick)
