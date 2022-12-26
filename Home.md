@@ -61,7 +61,7 @@
   * [LCA](LCA)
   * [Maximum matching](Maximum-matching)
   * [Kuhn](Kuhn)
-  * [Hamiltonian cycle](Hamilton-cycle)
+  * [Hamiltonian path](Hamiltonian-path)
 * **Geometry:**
   * [Basic concepts of geometry](Basic-concepts-of-geometry)
   * [Intersections](Intersections)
