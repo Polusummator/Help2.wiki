@@ -26,7 +26,7 @@
 
 </details>
 
-<details><summary><h3>String</h3></summary>
+<details><summary><h3>Strings</h3></summary>
 
   * [Hashes](Hashes)
   * [Z-function](Z-function)
