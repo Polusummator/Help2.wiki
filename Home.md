@@ -21,8 +21,7 @@
   * [Z-function](Z-function)
   * [Prefix-function](Prefix-function)
   * [Manacher](Manacher)
-  * Trie
-  * Suffix automaton (наверно, надо удалить)
+  * [Trie](Trie)
   * Huffman
 * **Dynamic programming:**
   * LCS
