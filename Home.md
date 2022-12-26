@@ -20,7 +20,7 @@
   * [Hashes](Hashes)
   * [Z-function](Z-function)
   * [Prefix-function](Prefix-function)
-  * Manacher
+  * [Manacher](Manacher)
   * Trie
   * Suffix automaton (наверно, надо удалить)
   * Huffman
