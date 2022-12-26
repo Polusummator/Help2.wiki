@@ -18,8 +18,8 @@
   * [Sorts](Sorts)
 * **Strings:**
   * [Hashes](Hashes)
-  * Z-function
-  * Prefix-function
+  * [Z-function](Z-function)
+  * [Prefix-function](Prefix-function)
   * Manacher
   * Trie
   * Suffix automaton (наверно, надо удалить)
