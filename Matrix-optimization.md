@@ -74,6 +74,7 @@ signed main() {
 $\begin{pmatrix} dp[n - 1]\\\ dp[n - 2]\\\ dp[n - 2]\\\ dp[n - 4] \end{pmatrix} \Rightarrow \begin{pmatrix} dp[n]\\\ dp[n - 1]\\\ dp[n - 2]\\\ dp[n - 3] \end{pmatrix}$
 
 Матрица, которую мы будем возводить в степень:
+
 $$\begin{pmatrix}
 2 & 0 & 10 & -3\\
 1 & 0 & 0 & 0\\
