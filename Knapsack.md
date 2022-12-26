@@ -157,4 +157,4 @@ signed main() {
 }
 ```
 
-Случай задачи о рюкзаке с большими весами решается с meet-in-the-middle (описано в [Meet-in-the-middle])
+Случай задачи о рюкзаке с большими весами решается с meet-in-the-middle (описано в [Meet-in-the-middle](Meet-in-the-middle))
