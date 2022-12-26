@@ -33,7 +33,8 @@ f(n + 1)
 $$\begin{pmatrix}
 1 & 1\\
 1 & 0
-\end{pmatrix}$$
+\end{pmatrix}
+$$
 
 Код:
 ```cpp
