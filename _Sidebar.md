@@ -1,8 +1,7 @@
 ### [Home](https://github.com/Polusummator/Help2/wiki)
 
-***
+<details><summary><h3>Mathematics</h3></summary>
 
-### Mathematics:
   * [Quick pow](Quick-pow)
   * [Bitwise operations](Bitwise-operations)
   * [Euler function](Euler-function)
@@ -13,9 +12,10 @@
   * [GCD and LCM](GCD-and-LCM)
   * [Number of combinations (nCr)](Number-of-combinations-(nCr))
 
-***
+</details>
 
-### Something:
+<details><summary><h3>Something</h3></summary>
+
   * [Date, time](Date,-time)
   * [Two pointers](Two-pointers)
   * [Testing](Testing)
@@ -24,9 +24,10 @@
   * [Ternary search](Ternary-search)
   * [Sorts](Sorts)
 
-***
+</details>
 
-### Strings:
+<details><summary><h3>String</h3></summary>
+
   * [Hashes](Hashes)
   * [Z-function](Z-function)
   * [Prefix-function](Prefix-function)
@@ -34,9 +35,10 @@
   * [Trie](Trie)
   * [Huffman](Huffman)
 
-***
+</details>
 
-### Dynamic programming:
+<details><summary><h3>Dynamic programming</h3></summary>
+
   * [LCS](LCS)
   * [LIS](LIS)
   * [LCIS](LCIS)
@@ -46,9 +48,10 @@
   * [Matrix optimization](Matrix-optimization)
   * [Meet-in-the-middle](Meet-in-the-middle)
 
-***
+</details>
 
-### Data structures:
+<details><summary><h3>Data structures</h3></summary>
+
   * [Heap](Heap)
   * [Segment tree](Segment-tree)
   * [Persistent segment tree](Persistent-segment-tree)
@@ -63,9 +66,10 @@
   * [Treap](Treap)
   * [Implicit treap](Implicit-treap)
 
-***
+</details>
 
-### Graphs:
+<details><summary><h3>Graphs</h3></summary>
+
   * [DFS](DFS)
   * [BFS](BFS)
   * [Ford-Bellman](Ford-Bellman)
@@ -82,8 +86,11 @@
   * [Kuhn](Kuhn)
   * [Hamiltonian path](Hamiltonian-path)
 
-***
+</details>
 
-### Geometry:
+<details><summary><h3>Geometry</h3></summary>
+
   * [Basic concepts of geometry](Basic-concepts-of-geometry)
   * [Intersections](Intersections)
+
+</details>
