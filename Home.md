@@ -47,21 +47,21 @@
   * Treap
   * Implicit treap
 * **Graphs:**
-  * DFS
-  * BFS
-  * Ford-Bellman
-  * Floyd
-  * Dijkstra
-  * Minimal spanning tree
-  * Topological sort
-  * Condensation
-  * 2-SAT
-  * Eulerian cycle
-  * Bridges and cutpoints
-  * LCA
-  * Maximal matching
-  * Kuhn
-  * Hamiltonian cycle
+  * [DFS](DFS)
+  * [BFS](BFS)
+  * [Ford-Bellman](Ford-Bellman)
+  * [Floyd](Floyd)
+  * [Dijkstra](Dijkstra))
+  * [Minimum spanning tree](Minimum-spanning-tree)
+  * [Topological sort](Topological-sort)
+  * [Condensation](Condensation)
+  * [2-SAT](Two-SAT)
+  * [Eulerian cycle](Eulerian-cycle)
+  * [Bridges and cutpoints](Bridges-and-cutpoints)
+  * [LCA](LCA)
+  * [Maximum matching](Maximum-matching)
+  * [Kuhn](Kuhn)
+  * [Hamiltonian cycle](Hamilton-cycle)
 * **Geometry:**
   * [Basic concepts of geometry](Basic-concepts-of-geometry)
   * [Intersections](Intersections)
