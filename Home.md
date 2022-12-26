@@ -27,8 +27,8 @@
   * [LCS](LCS)
   * [LIS](LIS)
   * [LCIS](LCIS)
-  * Knapsack
-  * Levenshtein
+  * [Knapsack](Knapsack)
+  * [Levenshtein](Levenshtein)
   * Convex Hull Trick
   * Matrix optimization
   * Meet-in-the-middle
