@@ -55,7 +55,7 @@
   * [Minimum spanning tree](Minimum-spanning-tree)
   * [Topological sort](Topological-sort)
   * [Condensation](Condensation)
-  * [2-SAT](Two-SAT)
+  * [2-SAT](2-SAT)
   * [Eulerian cycle](Eulerian-cycle)
   * [Bridges and cutpoints](Bridges-and-cutpoints)
   * [LCA](LCA)
