@@ -38,8 +38,8 @@
   * [Persistent segment tree](Persistent-segment-tree)
   * [Sparse table](Sparse-table)
   * [Sqrt-decomposition](Sqrt-decomposition)
-  * Mo
-  * Disjoint set union
+  * [Mo](Mo)
+  * [Disjoint set union](Disjoint-set-union)
   * Mergesort tree
   * 2D-problems with segment tree
   * Prefix sum
