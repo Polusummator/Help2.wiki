@@ -34,8 +34,8 @@
   * Meet-in-the-middle
 * **Data structures:**
   * [Heap](Heap)
-  * Segment tree
-  * Persistent segment tree
+  * [Segment tree](Segment-tree)
+  * [Persistent segment tree](Persistent-segment-tree)
   * Sparse table
   * Sqrt-decomposition
   * Mo
