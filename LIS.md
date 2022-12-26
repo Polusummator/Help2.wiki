@@ -65,7 +65,7 @@ cout << ans << el;
 7. Рассмотрели `a[6] = 6` \
 `dp = [-INF, 1, 2, 4, 6, INF, INF, INF, INF, INF]`
 8. Рассмотрели `a[7] = 9` \
-`dp = [-INF, 1, 2, 4, 6, 9, INF, INF, INF, INF]` \
+`dp = [-INF, 1, 2, 4, 6, 9, INF, INF, INF, INF]`
 9. Рассмотрели `a[8] = 5` \
 `dp = [-INF, 1, 2, 4, 5, 9, INF, INF, INF, INF]`
 

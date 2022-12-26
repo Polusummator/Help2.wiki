@@ -26,7 +26,7 @@
 * **Dynamic programming:**
   * [LCS](LCS)
   * [LIS](LIS)
-  * LCIS
+  * [LCIS](LCIS)
   * Knapsack
   * Levenshtein
   * Convex Hull Trick
