@@ -1,4 +1,4 @@
-### [Home](Home)
+### [Home](https://github.com/Polusummator/Help2/wiki)
 
 ***
 
