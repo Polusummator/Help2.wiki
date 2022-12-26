@@ -44,8 +44,8 @@
   * 2D-problems with segment tree
   * Prefix sum
   * Fenwick tree
-  * Treap
-  * Implicit treap
+  * [Treap](Treap)
+  * [Implicit treap](Implicit-treap)
 * **Graphs:**
   * [DFS](DFS)
   * [BFS](BFS)
