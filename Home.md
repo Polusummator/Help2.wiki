@@ -36,7 +36,7 @@
   * [Heap](Heap)
   * [Segment tree](Segment-tree)
   * [Persistent segment tree](Persistent-segment-tree)
-  * Sparse table
+  * [Sparse table](Sparse-table)
   * Sqrt-decomposition
   * Mo
   * Disjoint set union
