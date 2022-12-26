@@ -40,7 +40,7 @@
   * [Sqrt-decomposition](Sqrt-decomposition)
   * [Mo](Mo)
   * [Disjoint set union](Disjoint-set-union)
-  * Mergesort tree
+  * [Mergesort tree](Mergesort-tree)
   * 2D-problems with segment tree
   * Prefix sum
   * Fenwick tree
