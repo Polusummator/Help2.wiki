@@ -51,7 +51,7 @@
   * [BFS](BFS)
   * [Ford-Bellman](Ford-Bellman)
   * [Floyd](Floyd)
-  * [Dijkstra](Dijkstra))
+  * [Dijkstra](Dijkstra)
   * [Minimum spanning tree](Minimum-spanning-tree)
   * [Topological sort](Topological-sort)
   * [Condensation](Condensation)
