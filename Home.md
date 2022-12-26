@@ -31,7 +31,7 @@
   * [Levenshtein](Levenshtein)
   * [Convex Hull Trick](Convex-Hull-Trick)
   * [Matrix optimization](Matrix-optimization)
-  * Meet-in-the-middle
+  * [Meet-in-the-middle](Meet-in-the-middle)
 * **Data structures:**
   * [Heap](Heap)
   * [Segment tree](Segment-tree)
