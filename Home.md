@@ -43,7 +43,7 @@
   * [Mergesort tree](Mergesort-tree)
   * [2D-problems with segment tree](2D-problems-with-segment-tree)
   * [Prefix sum](Prefix-sum)
-  * Fenwick tree
+  * [Fenwick tree](Fenwick-tree)
   * [Treap](Treap)
   * [Implicit treap](Implicit-treap)
 * **Graphs:**
