@@ -24,8 +24,8 @@
   * [Trie](Trie)
   * [Huffman](Huffman)
 * **Dynamic programming:**
-  * LCS
-  * LIS
+  * [LCS](LCS)
+  * [LIS](LIS)
   * LCIS
   * Knapsack
   * Levenshtein
