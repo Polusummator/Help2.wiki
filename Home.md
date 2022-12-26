@@ -33,7 +33,7 @@
   * Matrix optimization
   * Meet-in-the-middle
 * **Data structures:**
-  * Heap
+  * [Heap](Heap)
   * Segment tree
   * Persistent segment tree
   * Sparse table
