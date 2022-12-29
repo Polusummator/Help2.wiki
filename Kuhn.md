@@ -15,7 +15,6 @@ vector<vector<int>> g; // len = n, хранить только для перво
 vector<int> used; // used[i] - номер последнего запуска алгоритма, в котором i было true
 vector<int> pairs; // len = m, сначала заполнен -1
 
-
 // Если граф задан как обычно
 int N;
 vector<vector<int>> G;
@@ -30,7 +29,6 @@ void color(int v, int c) {
         }
     }
 }
-
 
 bool kuhn(int v, int timer) {
     used[v] = timer;
@@ -62,7 +60,6 @@ signed main() {
     for (int i = 0; i < n; i++) {
         g[i] = G[col1[i]];
     }
-
 
     pairs.resize(m, -1);
     used.resize(n, -1);

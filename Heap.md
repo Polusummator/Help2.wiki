@@ -23,49 +23,63 @@
 
 Реализация (на минимум):
 
-```py
-# Чтобы поменять на кучу на максимум, достаточно изменить в heap_condition на >=, в compare_sons на max
-def heap_condition(par_num, v_num):
-    return par_num <= v_num
+```cpp
+class Heap {
+private:
+    vector<int> a;
 
-def compare_sons(son1, son2):
-    return min(son1, son2)
+    void go_down(int v) {
+        while (v * 2 + 1 < a.size()) {
+            int go_to = v * 2 + 1;
+            if (v * 2 + 2 < a.size() && a[v * 2 + 2] < a[v * 2 + 1]) {
+                go_to = v * 2 + 2;
+            }
+            if (a[v] > a[go_to]) {
+                swap(a[v], a[go_to]);
+                v = go_to;
+            }
+            else {
+                break;
+            }
+        }
+    }
 
-class Heap:
-    def __init__(self):
-        self.__a = []
+    void go_up(int v) {
+        while (v) {
+            int par = (v + 1) / 2 - 1;
+            if (a[par] > a[v]) {
+                swap(a[par], a[v]);
+                v = par;
+            }
+            else {
+                break;
+            }
+        }
+    }
+public:
+    Heap() {};
+    Heap(vector<int>& arr) { // создание кучи за O(n) из массива
+        a = arr;
+        for (int i = a.size() - 1; i >= 0; i--) {
+            go_down(i);
+        }
+    }
 
-    def go_down(self, v):
-        while v * 2 + 1 < len(self.__a):
-            go_to = v * 2 + 1
-            if v * 2 + 2 < len(self.__a) and compare_sons(self.__a[v * 2 + 2], self.__a[go_to]) == self.__a[v * 2 + 2]:
-                go_to = v * 2 + 2
-            if not heap_condition(self.__a[v], self.__a[go_to]):
-                self.__a[v], self.__a[go_to] = self.__a[go_to], self.__a[v]
-                v = go_to
-            else:
-                break
+    int get_min() {
+        return a[0];
+    }
 
-    def go_up(self, v):
-        while v:
-            par = (v + 1) // 2 - 1
-            if not heap_condition(self.__a[par], self.__a[v]):
-                self.__a[par], self.__a[v] = self.__a[v], self.__a[par]
-                v = par
-            else:
-                break
+    void add(int x) {
+        a.push_back(x);
+        go_up(a.size() - 1);
+    }
 
-    def get_top(self):
-        return self.__a[0]
-
-    def add(self, val):
-        self.__a.append(val)
-        self.go_up(len(self.__a) - 1)
-
-    def remove_top(self):
-        self.__a[0] = self.__a[-1]
-        self.__a.pop()
-        self.go_down(0)
+    void del_min() {
+        a[0] = a.back();
+        a.pop_back();
+        go_down(0);
+    }
+};
 ```
 
 ### Пирамидальная сортировка
