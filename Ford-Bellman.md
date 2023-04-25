@@ -29,10 +29,15 @@ signed main() {
     vector<int> d(n, INF);
     d[0] = 0;
     for (int i = 0; i < n - 1; i++) {
+        bool was_change = false;
         for (auto &e: edges) {
             if (d[e.v] != INF && d[e.u] > d[e.v] + e.w) {
                 d[e.u] = d[e.v] + e.w;
+                was_change = true;
             }
+        }
+        if (!was_change) {
+            break;
         }
     }
     return 0;
