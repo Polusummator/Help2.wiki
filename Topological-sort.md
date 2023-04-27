@@ -18,6 +18,7 @@ void dfs_ts(int v) {
             dfs_ts(u);
     }
     ts.push_back(v);
+}
 
 void top_sort() {
     used.assign(n, false);
@@ -25,6 +26,7 @@ void top_sort() {
         if (!used[v])
             dfs_ts(v);
     reverse(ts.begin(), ts.end());
+}
 ```
 
 Также для топологической сортировки существует **алгоритм Кана**\
