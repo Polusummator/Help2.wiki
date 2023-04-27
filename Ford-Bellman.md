@@ -212,7 +212,9 @@ void dfs(int v, vector<bool>& used, const vector<vector<int>>& g, const vector<i
     }
     used[v] = true;
     for (int u: g[v]) {
-        dfs(u, used, g, d, old, reach);
+        if (!used[u]) {
+            dfs(u, used, g, d, old, reach);
+        }
     }
 }
 ```
