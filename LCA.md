@@ -67,6 +67,7 @@ signed main() {
     int n;
     cin >> n;
     g.resize(n);
+    up.resize(n);
     tin.resize(n);
     tout.resize(n);
     REP(n - 1) {
