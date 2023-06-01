@@ -9,7 +9,7 @@ Primes = []  # Список, в котором будут простые чис�
 for d in range(2, N + 1):
     if isPrime[d]:
         Primes.append(d)
-        for i in range(d ** 2, N + 1, 2):  # Убираем лишние числа
+        for i in range(d ** 2, N + 1, d):  # Убираем лишние числа
             isPrime[i] = False
 print(Primes)
 ```
