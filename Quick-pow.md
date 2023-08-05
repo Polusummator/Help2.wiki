@@ -1,13 +1,17 @@
 # Быстрое возведение в степень
 
 ```py
-def quick_pow(x, y):
-    if not y:
-        return 1
-    if not y % 2:
-        ans = quick_pow(x, y // 2)
-        return ans * ans
-    return quick_pow(x, y - 1) * x
+int qpow(int x, int y, int mod) {
+    int res = 1;
+    while (y > 0) {
+        if (y & 1) {
+            res = (res * x) % mod;
+        }
+        y >>= 1;
+        x = (x * x) % mod;
+    }
+    return res;
+}
 ```
 
 Асимптотика - $O(\log{n})$
